@@ -15,6 +15,8 @@ author_profile: true
 * Kuczyński, Michał D.
 * Russell, Alexander J. B.
 * Sen, Samrat
+* Sorokina, Daria
+* Van Doorsselaere, Tom
 
 ## List of publications
 Click a title to see the abstract and any errata.
