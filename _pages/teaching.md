@@ -12,7 +12,7 @@ author_profile: true
 * Akshara Parul, _Magnetohydrodynamic spectroscopy (for cylindrical flux tubes in the solar atmosphere using Legolas)_, KU Leuven, 2022 (mentor, supervisor: Rony Keppens)
 
 ## Master research: non-dissertation projects
-* Inma Foulquié Mauser, _Faraday effect_, KU Leuven, 2026 (co-supervisor alongside Rony Keppens & Daniela Maci).
+* Inma Foulquié Mauser, _Faraday effect_, KU Leuven, 2026 (Advanced Reading Course, co-supervisor alongside Rony Keppens & Daniela Maci).
 
 ## List of courses
 
