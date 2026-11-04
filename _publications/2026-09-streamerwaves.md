@@ -5,8 +5,8 @@ permalink: /publication/2026-09-streamerwaves
 excerpt: "Preprint - [arXiv:2609.24442](https://arxiv.org/abs/2609.24442)"
 date: 2026-09-22
 venue: "Astronomy & Astrophysics"
-paperurl: "https://arxiv.org/abs/2609.24442"
-citation: "De Jonghe, J., Sorokina, D. and Van Doorsselaere, T. (2026). &quot;Streamer slab eigenmode analysis with the Legolas code.&quot; <i>Astron. Astrophys.</i> Accepted."
+paperurl: "https://doi.org/10.1051/0004-6361/202662024"
+citation: "De Jonghe, J., Sorokina, D. and Van Doorsselaere, T. (2026). &quot;Streamer slab eigenmode analysis with the Legolas code.&quot; <i>Astron. Astrophys.</i> 715, A107."
 ---
 
 __Abstract.__  
