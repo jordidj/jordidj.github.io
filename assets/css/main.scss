@@ -39,3 +39,45 @@
 @import "vendor/font-awesome/brands";
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
+
+.coauthor-scroll {
+    max-height: 200px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.coauthor-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 0;
+}
+
+.coauthor-table th {
+    position: sticky;
+    top: 0;
+    background-color: #f2f2f2;
+    z-index: 1;
+    text-align: left;
+}
+
+.coauthor-table th:first-child,
+.coauthor-table td:first-child {
+    width: 40%;
+}
+
+.coauthor-table th:last-child,
+.coauthor-table td:last-child {
+    width: 60%;
+}
+
+.coauthor-table th,
+.coauthor-table td {
+    padding: 6px 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.coauthor-table tbody tr:last-child td {
+    border-bottom: none;
+}
