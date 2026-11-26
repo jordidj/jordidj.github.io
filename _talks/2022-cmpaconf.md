@@ -2,6 +2,7 @@
 title: "Legolas: MHD spectroscopic analysis of the tearing mode"
 collection: talks
 type: "Contributed talk"
+category: scientific
 permalink: /talks/2022-cmpaconf
 excerpt: ""
 venue: "CmPA Retrospective in honor of prof. Stefaan Poedts"

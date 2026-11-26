@@ -2,6 +2,7 @@
 title: "GIMLI: connecting magnetohydrodynamic MPI-AMRVAC simulations to spectroscopy with the Legolas code"
 collection: talks
 type: "Contributed talk"
+category: scientific
 permalink: /talks/2026-astronum
 excerpt: ""
 venue: "ASTRONUM"

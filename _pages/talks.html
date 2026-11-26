@@ -13,6 +13,17 @@ Click a title to see the abstract or link to the poster.
 
 {% endif %}
 
-{% for post in site.talks reversed %}
+{% assign scientific = site.talks | where: "category", "scientific" | reverse %}
+{% assign outreach = site.talks | where: "category", "outreach" | reverse %}
+
+<h2>Scientific talks</h2>
+{% for post in scientific %}
   {% include archive-single-talk.html %}
 {% endfor %}
+
+{% if outreach.size > 0 %}
+<h2>Outreach talks</h2>
+{% for post in outreach %}
+  {% include archive-single-talk.html %}
+{% endfor %}
+{% endif %}

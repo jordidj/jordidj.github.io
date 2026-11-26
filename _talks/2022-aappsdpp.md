@@ -2,6 +2,7 @@
 title: "Modification of resistive tearing growth rate by equilibrium flow"
 collection: talks
 type: "Contributed talk"
+category: scientific
 permalink: /talks/2022-aappsdpp
 excerpt: ""
 venue: "AAPPS-DPP 2022"

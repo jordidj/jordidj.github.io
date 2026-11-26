@@ -2,6 +2,7 @@
 title: "MHD simulation of tearing-thermal instability"
 collection: talks
 type: "Contributed talk"
+category: scientific
 permalink: /talks/2025-ytworkshop
 excerpt: ""
 venue: "yt Workshop"

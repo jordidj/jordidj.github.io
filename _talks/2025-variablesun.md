@@ -2,6 +2,7 @@
 title: "Thermal instability in the stratified solar atmosphere, coronal loops and current sheets"
 collection: talks
 type: "Invited talk"
+category: scientific
 permalink: /talks/2025-variablesun
 excerpt: ""
 venue: "The Variable Sun: Past, Present, and Future Perspectives"

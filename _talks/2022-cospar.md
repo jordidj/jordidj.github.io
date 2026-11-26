@@ -2,6 +2,7 @@
 title: "Resistive tearing growth rate modification by equilibrium flow"
 collection: talks
 type: "Poster"
+category: scientific
 permalink: /talks/2022-cospar
 excerpt: ""
 venue: "COSPAR 2022"

@@ -2,6 +2,7 @@
 title: "Eigenmode initialisation of 2D (magneto)hydrodynamic simulations"
 collection: talks
 type: "Contributed talk & poster"
+category: scientific
 permalink: /talks/2026-aappsdpp
 excerpt: ""
 venue: "AAPPS-DPP 2026"

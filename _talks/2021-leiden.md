@@ -2,6 +2,7 @@
 title: "The Legolas code: a new tool for MHD wave spectroscopy"
 collection: talks
 type: "Joint talk & workshop"
+category: scientific
 permalink: /talks/2021-leiden
 excerpt: ""
 venue: "Magnetohydrodynamics: Physics for the 21st Century (Lorentz center)"

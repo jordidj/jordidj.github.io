@@ -2,6 +2,7 @@
 title: "Initiating MPI-AMRVAC with Legolas"
 collection: talks
 type: "Contributed talk"
+category: scientific
 permalink: /talks/2024-cococon
 excerpt: ""
 venue: "Coronal Cooling Conference"

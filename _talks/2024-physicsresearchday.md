@@ -2,6 +2,7 @@
 title: "Optimal initial perturbations for current sheet simulations"
 collection: talks
 type: "Poster"
+category: scientific
 permalink: /talks/2024-physicsresearchday
 excerpt: ""
 venue: "KU Leuven Physics Research Day"

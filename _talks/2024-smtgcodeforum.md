@@ -2,6 +2,7 @@
 title: "Efficient parameter studies with the Legolas code and connecting to non-linear simulations"
 collection: talks
 type: "Contributed talk"
+category: scientific
 permalink: /talks/2024-smtgcodeforum
 excerpt: ""
 venue: "SMTG Code Forum"

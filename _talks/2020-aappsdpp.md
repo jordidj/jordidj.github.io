@@ -2,6 +2,7 @@
 title: "A two-fluid analysis of waves in a warm ion-electron plasma"
 collection: talks
 type: "Contributed talk"
+category: scientific
 permalink: /talks/2020-aappsdpp
 excerpt: ""
 venue: "AAPPS-DPP 2020"
