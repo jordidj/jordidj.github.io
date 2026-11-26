@@ -10,7 +10,9 @@ date: 2026-02-28
 location: "Leuven, Belgium"
 ---
 
-Workshop at _STEM Universiteit_, KU Leuven, Leuven, Belgium, for kids aged 12 to 15. English title: "The Sun in action: sunspots demystified"
+__English title:__ "The Sun in action: sunspots demystified"
+
+Workshop at _STEM Universiteit_, KU Leuven, Leuven, Belgium, for kids aged 12 to 15.
 
 No abstract available.
 {: .notice}
